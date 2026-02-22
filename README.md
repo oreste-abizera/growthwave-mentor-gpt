@@ -1,6 +1,8 @@
 # 🎓 Growthwave Mentor-GPT
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/oreste-abizera/growthwave-mentor-gpt/blob/main/fine-tuning-pipeline-trained.ipynb)
+[![Demo Video](https://img.shields.io/badge/Demo-YouTube-red?logo=youtube)](https://youtu.be/TcN75pUjGl8)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Gradio-orange?logo=gradio)](https://fc0b04d04f37b9124a.gradio.live)
 
 **Growthwave Mentor-GPT** is a domain-specific Large Language Model fine-tuned to serve as a specialized coding mentor for students at Growthwave Academy. Built on top of Google's `Gemma-2b-it`, the model is adapted using parameter-efficient fine-tuning (QLoRA / LoRA) to provide clear, student-friendly explanations of programming concepts, debugging help, and algorithm guidance.
 
@@ -13,6 +15,7 @@
 - [Fine-Tuning Methodology](#fine-tuning-methodology)
 - [Performance Metrics](#performance-metrics)
 - [How to Run](#how-to-run)
+- [Demo](#demo)
 - [Example Conversations](#example-conversations)
 - [Project Structure](#project-structure)
 
@@ -176,6 +179,18 @@ jupyter notebook "fine-tuning-pipeline-trained.ipynb"
 ```
 
 > ⚠️ Local execution requires an NVIDIA GPU with at least 8 GB VRAM and CUDA 11.8+.
+
+---
+
+## Demo
+
+| Resource | Link |
+|----------|------|
+| 🎥 Demo Video | [Watch on YouTube](https://youtu.be/TcN75pUjGl8) |
+| 🚀 Live Gradio App | [fc0b04d04f37b9124a.gradio.live](https://fc0b04d04f37b9124a.gradio.live) |
+| 📓 Notebook | [Open in Colab](https://colab.research.google.com/github/oreste-abizera/growthwave-mentor-gpt/blob/main/fine-tuning-pipeline-trained.ipynb) |
+
+> **Note**: The Gradio share link expires after 1 week from the training date (2026-02-22). To relaunch, re-run the final cell of the notebook on a GPU.
 
 ---
 
